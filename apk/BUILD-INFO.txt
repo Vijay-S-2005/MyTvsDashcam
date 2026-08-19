@@ -1,0 +1,9 @@
+myTVS Dashcam - debug build
+file          : MyTvsDashcam-v2.2-debug.apk
+versionName   : 2.2
+versionCode   : 4
+size          : 18.9 MB
+built         : 2026-08-19 11:57
+applicationId : com.mytvs.dashcam
+minSdk        : 24  (Android 7.0)
+targetSdk     : 36

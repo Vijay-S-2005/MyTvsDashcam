@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Lets the share sheet and external players read files this app saved. -->
+<paths>
+    <external-files-path name="movies" path="Movies/" />
+    <cache-path name="cache" path="." />
+</paths>
